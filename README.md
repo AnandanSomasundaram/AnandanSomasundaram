@@ -2,7 +2,7 @@
 
 IT Operations & Security Analyst based in Adelaide, South Australia, with 3+ years of experience across IT support, Microsoft 365 and Entra ID administration, cyber security and automation.
 
-I started out in hands-on IT support, working as a freelance IT administrator and providing Level 1 support alongside a procurement role and have grown into cloud identity and security work. Today I'm the Global Administrator for a not-for-profit's Microsoft 365 setup and I build home labs to practise infrastructure, from Active Directory to firewalls. I hold a Bachelor of Information Technology (Networking and Cybersecurity) from Flinders University with Cisco routing and switching studies and a Microsoft SC-900 certification.
+I started out in hands-on IT support, working as a freelance IT administrator and providing Level 1 support alongside a procurement role and have grown into cloud identity and security work. Today I'm the Global Administrator for a not-for-profit's Microsoft 365 setup and I build home labs to practise infrastructure, from Active Directory and firewalls to hybrid identity with Intune. I hold a Bachelor of Information Technology (Networking and Cybersecurity) from Flinders University with Cisco routing and switching studies and a Microsoft SC-900 certification.
 
 ## Home labs
 
@@ -12,6 +12,7 @@ Hands-on labs I've built on my own PC with Hyper-V, each written up with the des
 | --- | --- | --- |
 | **Hyper-V Active Directory Home Lab** | A Windows Server 2025 domain controller running Active Directory, DNS, DHCP, a restricted file share and four Group Policies, with a Windows 11 PC joined to the domain and six service desk tickets including lockouts, password resets, access requests and offboarding | [GitHub](https://github.com/AnandanSomasundaram/HomeLab-Active-Directory) · [One-page summary (PDF)](https://anandansomasundaram.github.io/files/HyperV-Active-Directory-Lab-Summary.pdf) |
 | **Firewall and Network Segmentation Home Lab** | An OPNsense firewall that splits the lab into server and staff networks, with routing, NAT, a DHCP relay and five least privilege rules, plus six tickets worked through the firewall logs | [GitHub](https://github.com/AnandanSomasundaram/HomeLab-Firewall-Segmentation) · [One-page summary (PDF)](https://anandansomasundaram.github.io/files/Firewall-Segmentation-Lab-Summary.pdf) |
+| **Intune and Hybrid Identity Home Lab** | The lab domain connected to Microsoft 365 with Entra Connect Sync and hybrid join, a PC managed by Intune with compliance, silent BitLocker and an update ring and Conditional Access that only lets compliant devices into Microsoft 365, plus six cloud helpdesk tickets including a sync scope problem, a compliance lockout, BitLocker recovery and a leaver | [GitHub](https://github.com/AnandanSomasundaram/HomeLab-Intune-Hybrid-Identity) · [One-page summary (PDF)](https://anandansomasundaram.github.io/files/Intune-Hybrid-Identity-Lab-Summary.pdf) |
 
 ## What I do
 
@@ -25,7 +26,7 @@ Hands-on labs I've built on my own PC with Hyper-V, each written up with the des
 
 - **Automation.** I build PowerShell scripts with Microsoft Graph API and certificate-based authentication that produce monthly identity audit reports covering inactive users, role assignments, disabled accounts and unlicensed users, scheduled through Task Scheduler. I've also built a Power Automate flow that archives emails and their attachments to SharePoint.
 
-- **Infrastructure and networking.** In my home labs I've built Windows Server with Active Directory, DNS, DHCP and Group Policy and an OPNsense firewall with network segmentation, NAT, DHCP relay and least privilege rules.
+- **Infrastructure and networking.** In my home labs I've built Windows Server with Active Directory, DNS, DHCP and Group Policy and an OPNsense firewall with network segmentation, NAT, DHCP relay and least privilege rules. I've also connected that domain to Microsoft 365 with Entra Connect Sync, hybrid joined a PC and managed it with Intune.
 
 - **Websites.** I built a 25+ page WordPress website for a not-for-profit wellbeing centre from scratch: choosing the hosting, registering the domain, configuring DNS, designing the pages in Elementor and checking colour contrast against WCAG guidelines. I now manage its domains, including registrar transfers and a full hosting migration and I diagnosed and fixed an outage caused by an Elementor version conflict.
 
